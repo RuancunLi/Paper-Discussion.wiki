@@ -18,7 +18,7 @@ Topic: Gas properties in cosmological simulations <br/>
 Time: TBD <br/>
 Location: Online <br/>
 Host: Ruancun Li <br/>
-Participants: Jinyi Shangguan <br/>
+Participants: Jinyi Shangguan, Yuanze Ding <br/>
 Reading list: [Diemer et al. 2019](https://ui.adsabs.harvard.edu/abs/2019MNRAS.487.1529D/abstract), [Dave et al.2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497..146D/abstract), [Popping et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...882..137P/abstract), [Popping et al. 2021](https://ui.adsabs.harvard.edu/abs/2021arXiv210112218P/abstract)
 
 Topic: Interesting papers on arxiv <br/>
