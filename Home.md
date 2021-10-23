@@ -9,8 +9,7 @@ Every one can propose topics to be discussed in the future
 
 ## Discussion schedule
 
-Topic: Gas properties in cosmological simulations
-
+Topic: Gas properties in cosmological simulations <br/>
 Time: TBD
 
 Location: TBD
