@@ -1,6 +1,11 @@
 # Welcome to the Paper-Discussion wiki!
 
-## Readme
+## README
+
+The page is organized into 3 part: 1) Topic lists; 2) Discussion schedule; 3) Discussion history <br/>
+1) Topic lists: Every one can propose topics to be discussed in the future <br/>
+2) Discussion schedule: Whenever you read some interesting papers, or you want to discuss papers related to the topics in 1), you can schedule a discussion, including the **Topic**(specific or just recent interesting papers)/**Time**(it's better to fix a time, e.g. 10:15am some day, but time should be flexible to let any participant to join, e.g. evening is better for Shangguan to join)/**Location**(e.g. KIAA208 or outside Luis' office ... or online)/**Host**(the one to lead the discussion)/**Participants**(before the discussion, everyone can add your name as Participants, to let others know you will join the discussion)/**Reading list**(critical papers for the discussion) <br/>
+3) Discussion history: Once a scheduled discussion succeed, move it from 2) to 3)
 
 ## Topic lists
 
