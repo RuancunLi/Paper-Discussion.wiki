@@ -9,8 +9,8 @@ The page is organized into 3 part: 1) Topic lists; 2) Discussion schedule; 3) Di
 
 ## Topic lists
 
-Every one can propose topics to be discussed in the future
-
+Multi-phase gas outflow <br/>
+Reading list: [Gaspari et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.466..677G/abstract)
 
 ## Discussion schedule
 
@@ -18,7 +18,7 @@ Topic: Gas properties in cosmological simulations <br/>
 Time: TBD <br/>
 Location: Online <br/>
 Host: Ruancun Li <br/>
-Participants: Jinyi Shangguan, Yuanze Ding <br/>
+Participants: Ruancun Li, Jinyi Shangguan, Yuanze Ding, Juan Molina <br/>
 Reading list: [Diemer et al. 2019](https://ui.adsabs.harvard.edu/abs/2019MNRAS.487.1529D/abstract), [Dave et al.2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497..146D/abstract), [Popping et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...882..137P/abstract), [Popping et al. 2021](https://ui.adsabs.harvard.edu/abs/2021arXiv210112218P/abstract)
 
 Topic: Interesting papers on arxiv <br/>
