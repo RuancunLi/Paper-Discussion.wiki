@@ -19,7 +19,7 @@ Time: 2021/11/3 <br/>
 Location: Online <br/>
 Host: Ruancun Li <br/>
 Participants: Ruancun Li, Jinyi Shangguan, Yuanze Ding, Juan Molina <br/>
-Reading list: [Diemer et al. 2019](https://ui.adsabs.harvard.edu/abs/2019MNRAS.487.1529D/abstract), [Dave et al.2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497..146D/abstract), [Popping et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...882..137P/abstract), [Popping et al. 2021](https://ui.adsabs.harvard.edu/abs/2021arXiv210112218P/abstract), [Watts et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.499.5205W/abstract), [Stevens et al. 2021](https://ui.adsabs.harvard.edu/abs/2021MNRAS.502.3158S/abstract)
+Reading list: [Diemer et al. 2019](https://ui.adsabs.harvard.edu/abs/2019MNRAS.487.1529D/abstract), [Dave et al.2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497..146D/abstract), [Popping et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...882..137P/abstract), [Popping et al. 2021](https://ui.adsabs.harvard.edu/abs/2021arXiv210112218P/abstract), [Watts et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.499.5205W/abstract), [Stevens et al. 2021](https://ui.adsabs.harvard.edu/abs/2021MNRAS.502.3158S/abstract), [Hill et al. 2021](https://ui.adsabs.harvard.edu/abs/2021MNRAS.505...65H/abstract)
 
 Topic: Interesting papers on arxiv <br/>
 Time: TBD <br/>
