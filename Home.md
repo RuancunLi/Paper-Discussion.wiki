@@ -14,12 +14,6 @@ Reading list: [Gaspari et al. 2017](https://ui.adsabs.harvard.edu/abs/2017MNRAS.
 
 ## Discussion schedule
 
-Topic: Gas properties in cosmological simulations <br/>
-Time: 2021/11/3 <br/>
-Location: Online <br/>
-Host: Ruancun Li <br/>
-Participants: Ruancun Li, Jinyi Shangguan, Yuanze Ding, Juan Molina <br/>
-Reading list: [Diemer et al. 2019](https://ui.adsabs.harvard.edu/abs/2019MNRAS.487.1529D/abstract), [Dave et al.2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497..146D/abstract), [Popping et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...882..137P/abstract), [Popping et al. 2021](https://ui.adsabs.harvard.edu/abs/2021arXiv210112218P/abstract), [Watts et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.499.5205W/abstract), [Stevens et al. 2021](https://ui.adsabs.harvard.edu/abs/2021MNRAS.502.3158S/abstract), [Hill et al. 2021](https://ui.adsabs.harvard.edu/abs/2021MNRAS.505...65H/abstract), [Pillepich et al. 2019](https://academic.oup.com/mnras/article/490/3/3196/5566345)
 
 Topic: Interesting papers on arxiv <br/>
 Time: TBD <br/>
@@ -30,6 +24,13 @@ Reading list: TBD
 
 
 ## Discussion history
+
+Topic: Gas properties in cosmological simulations <br/>
+Time: 2021/11/3 <br/>
+Location: Online <br/>
+Host: Ruancun Li <br/>
+Participants: Ruancun Li, Jinyi Shangguan, Yuanze Ding, Juan Molina, Luis Ho, Mingyang Zhuang, Yang Li <br/>
+Reading list: [Diemer et al. 2019](https://ui.adsabs.harvard.edu/abs/2019MNRAS.487.1529D/abstract), [Dave et al.2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497..146D/abstract), [Popping et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...882..137P/abstract), [Popping et al. 2021](https://ui.adsabs.harvard.edu/abs/2021arXiv210112218P/abstract), [Watts et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.499.5205W/abstract), [Stevens et al. 2021](https://ui.adsabs.harvard.edu/abs/2021MNRAS.502.3158S/abstract), [Hill et al. 2021](https://ui.adsabs.harvard.edu/abs/2021MNRAS.505...65H/abstract), [Pillepich et al. 2019](https://academic.oup.com/mnras/article/490/3/3196/5566345)
 
 Topic: AGN feedback in simulations <br/>
 Time: 2021/10/22 <br/>
